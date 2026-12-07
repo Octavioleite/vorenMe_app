@@ -153,7 +153,7 @@ export interface PhotoSpec { aspect: string; ratio: number; shape: string; px: s
 const VERTICAL: PhotoSpec = { aspect: 'aspect-[4/5]', ratio: 4 / 5, shape: 'vertical (4:5)', px: '1080 × 1350 px' }
 const SQUARE: PhotoSpec = { aspect: 'aspect-square', ratio: 1, shape: 'quadrada (1:1)', px: '1080 × 1080 px' }
 export const PHOTO_SPEC: Record<Style, PhotoSpec> = {
-  criador: VERTICAL, atelie: VERTICAL, glam: VERTICAL, sobrio: VERTICAL, oficio: VERTICAL, galeria: VERTICAL,
+  criador: VERTICAL, atelie: VERTICAL, glam: VERTICAL, sobrio: VERTICAL, oficio: VERTICAL, galeria: VERTICAL, tech: VERTICAL,
   palco: { ...VERTICAL, note: 'Ela fica em duas cores (preto e a cor do cartão): foto com bastante contraste fica melhor.' },
   leve: { aspect: 'aspect-[4/3]', ratio: 4 / 3, shape: 'horizontal (4:3)', px: '1440 × 1080 px', note: 'O nome fica numa faixa na cor do cartão, abaixo da foto.' },
   sereno: { aspect: 'aspect-[10/11]', ratio: 10 / 11, shape: 'quase quadrada (10:11)', px: '1080 × 1188 px', note: 'Aparece em arco, com o nome abaixo da foto.' },

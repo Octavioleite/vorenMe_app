@@ -1460,6 +1460,52 @@ dialog.qr-dialog[open] > * {
   order: -1;
 }
 
+/* tech: software, startups, TI. Geist apertada, textos de apoio em mono como num terminal, quinas secas,
+   grade fina na cor do cartão que some nas bordas, foto com contorno aceso e produto (destaque) primeiro.
+   ponytail: mono do sistema (ui-monospace); adicionar Geist Mono se a diferença entre aparelhos incomodar. */
+[data-style='tech'] {
+  --mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+  --display-weight: 650;
+  --display-tracking: -0.055em;
+  --display-leading: 0.86;
+  --display-size: 18cqi;
+  --radius: 6px;
+  --radius-ctl: 6px;
+  --tag-radius: 4px;
+  --tag-size: 12px;
+  --tint: 4%;
+  --tile-shadow: inset 0 1px 0 color-mix(in oklab, var(--accent) 14%, transparent);
+  --card-shadow: 0 0 0 1px color-mix(in oklab, var(--accent) 45%, transparent),
+    0 30px 80px -36px color-mix(in oklab, var(--accent) 55%, transparent);
+}
+/* A 1ª camada apaga a grade fora do alto da tela: só o topo fica quadriculado. */
+[data-style='tech'] body {
+  background:
+    radial-gradient(120% 70% at 50% 0%, transparent 30%, var(--bg) 75%),
+    linear-gradient(color-mix(in oklab, var(--accent) 9%, transparent) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, color-mix(in oklab, var(--accent) 9%, transparent) 1px, transparent 1px) 0 0 / 32px 32px,
+    var(--bg);
+  background-attachment: fixed;
+}
+[data-style='tech'] :is(.tag, .id-niche, .id-handle) {
+  font-family: var(--mono);
+  letter-spacing: -0.01em;
+}
+[data-style='tech'] .id-niche::before {
+  content: '> ';
+  color: var(--accent);
+}
+[data-style='tech'] .tile {
+  border-color: var(--line-strong);
+  transition: border-color var(--dur-2);
+}
+[data-style='tech'] .tile:hover {
+  border-color: color-mix(in oklab, var(--accent) 50%, var(--line-strong));
+}
+[data-style='tech'] .t-featured {
+  order: -1;
+}
+
 /* ── Edição direta na prévia do painel (Hero.tsx / App.tsx, ?preview) ─────────── */
 .drag-text[data-selected] {
   outline: 2px solid var(--accent);

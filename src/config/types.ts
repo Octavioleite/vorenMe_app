@@ -39,7 +39,7 @@ export type Platform = 'instagram' | 'tiktok' | 'youtube' | 'pinterest' | 'spoti
 export type Theme = 'dark' | 'light'
 
 /** Personalidade visual do cartão: fonte de destaque, formas, moldura da foto e textura (index.css, [data-style]). */
-export const STYLES = ['criador', 'forte', 'tinta', 'atelie', 'sereno', 'glam', 'clinica', 'leve', 'sobrio', 'palco', 'oficio', 'galeria', 'simples'] as const
+export const STYLES = ['criador', 'forte', 'tinta', 'atelie', 'sereno', 'glam', 'clinica', 'leve', 'sobrio', 'palco', 'oficio', 'galeria', 'tech', 'simples'] as const
 export type Style = (typeof STYLES)[number]
 
 export interface Photo {

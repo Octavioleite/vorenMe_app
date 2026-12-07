@@ -59,6 +59,7 @@ const STYLE_NAMES: Record<Style, [string, string]> = {
   palco: ['Palco', 'Música, DJ, eventos'],
   oficio: ['Ofício', 'Serviços, obra, reforma'],
   galeria: ['Galeria', 'Foto, arquitetura, design'],
+  tech: ['Tech', 'Software, startups, TI'],
   simples: ['Simples', 'Só o essencial'],
 }
 const SWATCHES = ['#6D3BF5', '#E8552B', '#2A7A8C', '#3B82C4', '#7A8F6B', '#B5838D', '#121214']
