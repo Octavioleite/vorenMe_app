@@ -15,6 +15,7 @@ interface Summary {
   byDay: { day: string; views: number; clicks: number }[]
   byHour: { hour: number; views: number }[]
   bySource: { source: string; count: number }[]
+  byCampaign?: { campaign: string; count: number }[] // ausente se a API publicada ainda for a antiga
   byTarget: { target: string; count: number }[]
 }
 
@@ -363,6 +364,8 @@ export function Stats({ cardId, onBack, onAuthLost, admin = false }: { cardId: s
                 <Ranked title="O que mais clicaram" names={TARGET} empty="Nenhum clique nesse período."
                   rows={data.byTarget.map((r) => ({ key: r.target, count: r.count }))} />
               </div>
+              <Ranked title="Visitas por campanha" names={{}} empty="Nenhuma visita com campanha. Para acompanhar um anúncio ou post, coloque ?utm_source=instagram&utm_campaign=natal no final do link do cartão."
+                rows={(data.byCampaign ?? []).map((r) => ({ key: r.campaign, count: r.count }))} />
 
               <section className="tile p-5 sm:p-6">
                 <h2 className="text-[16px] font-semibold">Horários de pico</h2>
